@@ -6,11 +6,6 @@
       "charts_30d": {
         "sale_volume": [
           {
-            "date": "2026-12-10",
-            "label": "10 Dec",
-            "value": 0
-          },
-          {
             "date": "2026-12-11",
             "label": "11 Dec",
             "value": 0
@@ -38,16 +33,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "psf": [
           {
-            "date": "2026-12-10",
-            "label": "10 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-11",
             "label": "11 Dec",
             "value": null
@@ -75,16 +70,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "sale_volume_ma7": [
           {
-            "date": "2026-12-10",
-            "label": "10 Dec",
-            "value": 0
-          },
-          {
             "date": "2026-12-11",
             "label": "11 Dec",
             "value": 0
@@ -112,16 +107,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "psf_ma7": [
           {
-            "date": "2026-12-10",
-            "label": "10 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-11",
             "label": "11 Dec",
             "value": null
@@ -149,6 +144,11 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
@@ -156,7 +156,7 @@
         "psf_weekly": [],
         "wow_volume_pct": null,
         "wow_psf_pct": null,
-        "window_label": "2026-12-10 → 2026-12-16 (Dubai, 7 days)",
+        "window_label": "2026-12-11 → 2026-12-17 (Dubai, 7 days)",
         "window_days": 7
       },
       "recent_sales_transactions": [
@@ -443,7 +443,7 @@
           "chg_period_label": "vs prior 7 days",
           "chg_yoy": "N/A",
           "trend": "flat",
-          "period": "Last 7 days (Dubai) — 11 Dec 2026 – 17 Dec 2026",
+          "period": "Last 7 days (Dubai) — 12 Dec 2026 – 18 Dec 2026",
           "source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
         },
         "sale_value_aed": {
@@ -452,7 +452,7 @@
           "chg_period_label": "vs prior 7 days",
           "chg_yoy": "N/A",
           "trend": "flat",
-          "period": "Last 7 days (Dubai) — 11 Dec 2026 – 17 Dec 2026",
+          "period": "Last 7 days (Dubai) — 12 Dec 2026 – 18 Dec 2026",
           "source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
         },
         "rent_volume": {
@@ -461,7 +461,7 @@
           "chg_period_label": "vs prior 7 days",
           "chg_yoy": "N/A",
           "trend": "flat",
-          "period": "Last 7 days (Dubai) — 11 Dec 2026 – 17 Dec 2026",
+          "period": "Last 7 days (Dubai) — 12 Dec 2026 – 18 Dec 2026",
           "source": "Rental CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/rentals.csv)"
         },
         "rent_value_aed": {
@@ -470,11 +470,11 @@
           "chg_period_label": "vs prior 7 days",
           "chg_yoy": "N/A",
           "trend": "flat",
-          "period": "Last 7 days (Dubai) — 11 Dec 2026 – 17 Dec 2026",
+          "period": "Last 7 days (Dubai) — 12 Dec 2026 – 18 Dec 2026",
           "source": "Rental CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/rentals.csv)",
           "note": "Sum of annualised rent (AED) for the week — contract rent not used."
         },
-        "period_label": "Last 7 days (Dubai) — 11 Dec 2026 – 17 Dec 2026"
+        "period_label": "Last 7 days (Dubai) — 12 Dec 2026 – 18 Dec 2026"
       },
       "prices": {
         "apt_psf_aed": "N/A",
@@ -491,7 +491,7 @@
         "townhouse_avg_aed_yield_ref_num": 3559776.4804735817,
         "yield_ref_lookback_days": "90",
         "price_index_chg_yoy": "N/A",
-        "price_period": "Last 7 days (Dubai) — 11 Dec 2026 – 17 Dec 2026",
+        "price_period": "Last 7 days (Dubai) — 12 Dec 2026 – 18 Dec 2026",
         "price_source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
       },
       "market_split": {
@@ -499,7 +499,7 @@
         "secondary_pct": "N/A",
         "offplan_chg_yoy": "N/A",
         "dominant_segment": "N/A",
-        "split_period": "Last 7 days (Dubai) — 11 Dec 2026 – 17 Dec 2026",
+        "split_period": "Last 7 days (Dubai) — 12 Dec 2026 – 18 Dec 2026",
         "note": "Off-plan is detected from Select Data Points = Oqood in your sales CSV."
       },
       "top_areas": [],
@@ -534,7 +534,7 @@
         "landlord_vs_tenant": "balanced",
         "note": "Rental metrics use Annualised Rental Price (AED) only. Weekly count/value + new vs renewal (Rent Recurrence) + bed averages.",
         "rental_source": "Rental CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/rentals.csv)",
-        "rental_period": "Last 7 days (Dubai) — 11 Dec 2026 – 17 Dec 2026",
+        "rental_period": "Last 7 days (Dubai) — 12 Dec 2026 – 18 Dec 2026",
         "txn_by_building_bed": {
           "hub canal 1|1|apt": {
             "avg": 60031,
@@ -1569,8 +1569,8 @@
             "n": 32
           },
           "residences at marina gate|2|apt": {
-            "avg": 206468,
-            "n": 174
+            "avg": 206736,
+            "n": 173
           },
           "building 220|Studio|apt": {
             "avg": 44956,
@@ -1625,8 +1625,8 @@
             "n": 17
           },
           "torch|1|apt": {
-            "avg": 84894,
-            "n": 71
+            "avg": 84892,
+            "n": 70
           },
           "al khair 3 building|2|apt": {
             "avg": 105000,
@@ -2673,8 +2673,8 @@
             "n": 181
           },
           "residences at marina gate|1|apt": {
-            "avg": 134355,
-            "n": 227
+            "avg": 134061,
+            "n": 225
           },
           "bella rose|Studio|apt": {
             "avg": 46259,
@@ -3093,8 +3093,8 @@
             "n": 76
           },
           "52 42 towers|2|apt": {
-            "avg": 179232,
-            "n": 106
+            "avg": 179129,
+            "n": 105
           },
           "jumeirah garden building 4|1|apt": {
             "avg": 80000,
@@ -4017,8 +4017,8 @@
             "n": 3
           },
           "marina diamonds|1|apt": {
-            "avg": 70302,
-            "n": 224
+            "avg": 70223,
+            "n": 223
           },
           "building x-08|Studio|apt": {
             "avg": 30857,
@@ -4045,8 +4045,8 @@
             "n": 43
           },
           "torch|2|apt": {
-            "avg": 119675,
-            "n": 120
+            "avg": 119773,
+            "n": 119
           },
           "pulse residence park | the pulse residence park b4|1|apt": {
             "avg": 51522,
@@ -5829,8 +5829,8 @@
             "n": 12
           },
           "al sahab|1|apt": {
-            "avg": 99558,
-            "n": 42
+            "avg": 99336,
+            "n": 40
           },
           "al ghurair centre|3|apt": {
             "avg": 126270,
@@ -7969,8 +7969,8 @@
             "n": 35
           },
           "marina diamonds|Studio|apt": {
-            "avg": 54791,
-            "n": 129
+            "avg": 54782,
+            "n": 128
           },
           "jewelz by danube|1|apt": {
             "avg": 67863,
@@ -8009,8 +8009,8 @@
             "n": 8
           },
           "marina promenade|1|apt": {
-            "avg": 111233,
-            "n": 149
+            "avg": 111173,
+            "n": 148
           },
           "bloom heights tower b|Studio|apt": {
             "avg": 52566,
@@ -9917,8 +9917,8 @@
             "n": 8
           },
           "sulafa tower|1|apt": {
-            "avg": 74613,
-            "n": 179
+            "avg": 74414,
+            "n": 178
           },
           "al jabri building|2|apt": {
             "avg": 61260,
@@ -10245,8 +10245,8 @@
             "n": 7
           },
           "dec towers|1|apt": {
-            "avg": 75518,
-            "n": 52
+            "avg": 75626,
+            "n": 51
           },
           "building 42|Studio|apt": {
             "avg": 32461,
@@ -11033,8 +11033,8 @@
             "n": 4
           },
           "marina vista tower 1|1|apt": {
-            "avg": 131451,
-            "n": 62
+            "avg": 131147,
+            "n": 61
           },
           "building r-14|1|apt": {
             "avg": 38163,
@@ -11053,8 +11053,8 @@
             "n": 15
           },
           "princess tower|2|apt": {
-            "avg": 119779,
-            "n": 95
+            "avg": 119670,
+            "n": 94
           },
           "shorooq building 20|1|apt": {
             "avg": 53444,
@@ -13573,8 +13573,8 @@
             "n": 10
           },
           "cayan tower|1|apt": {
-            "avg": 119717,
-            "n": 48
+            "avg": 119818,
+            "n": 47
           },
           "green diamond one|2|apt": {
             "avg": 76649,
@@ -17829,8 +17829,8 @@
             "n": 5
           },
           "23 marina|3|apt": {
-            "avg": 215577,
-            "n": 45
+            "avg": 215590,
+            "n": 44
           },
           "zaya hameni|2|apt": {
             "avg": 118050,
@@ -18517,8 +18517,8 @@
             "n": 14
           },
           "52 42 towers|1|apt": {
-            "avg": 118455,
-            "n": 45
+            "avg": 117397,
+            "n": 44
           },
           "building s-01|1|apt": {
             "avg": 44750,
@@ -18537,8 +18537,8 @@
             "n": 4
           },
           "beach vista tower 2|2|apt": {
-            "avg": 204656,
-            "n": 32
+            "avg": 204161,
+            "n": 31
           },
           "building 241|Studio|apt": {
             "avg": 44162,
@@ -19481,8 +19481,8 @@
             "n": 23
           },
           "marina terrace|2|apt": {
-            "avg": 151871,
-            "n": 15
+            "avg": 153791,
+            "n": 14
           },
           "building p-25|Studio|apt": {
             "avg": 29235,
@@ -19593,8 +19593,8 @@
             "n": 7
           },
           "liv marina tower|2|apt": {
-            "avg": 237879,
-            "n": 17
+            "avg": 233684,
+            "n": 16
           },
           "29 boulevard tower 1|2|apt": {
             "avg": 143979,
@@ -22193,8 +22193,8 @@
             "n": 11
           },
           "palace beach residence tower 2|2|apt": {
-            "avg": 200162,
-            "n": 36
+            "avg": 191596,
+            "n": 35
           },
           "berkeley place|Studio|apt": {
             "avg": 73500,
@@ -24025,8 +24025,8 @@
             "n": 6
           },
           "marina wharf|3|apt": {
-            "avg": 155151,
-            "n": 33
+            "avg": 154999,
+            "n": 32
           },
           "cbd-b03|2|apt": {
             "avg": 55813,
@@ -25009,8 +25009,8 @@
             "n": 5
           },
           "marina crown|1|apt": {
-            "avg": 79072,
-            "n": 55
+            "avg": 78832,
+            "n": 54
           },
           "al wasl hub block 2|2|apt": {
             "avg": 83823,
@@ -27669,8 +27669,8 @@
             "n": 7
           },
           "banyan tree residences|2|apt": {
-            "avg": 405622,
-            "n": 15
+            "avg": 406738,
+            "n": 14
           },
           "nad al sheba 1|2|apt": {
             "avg": 117000,
@@ -36949,8 +36949,8 @@
             "n": 4
           },
           "beach isle tower 2|1|apt": {
-            "avg": 119674,
-            "n": 18
+            "avg": 118807,
+            "n": 17
           },
           "sunrise bay tower 2|3|apt": {
             "avg": 356718,
@@ -39535,8 +39535,8 @@
             "n": 287
           },
           "dubai marina|Studio|apt": {
-            "avg": 64198,
-            "n": 663
+            "avg": 64211,
+            "n": 662
           },
           "business bay|2|apt": {
             "avg": 133503,
@@ -39695,8 +39695,8 @@
             "n": 412
           },
           "dubai marina|2|apt": {
-            "avg": 147675,
-            "n": 3110
+            "avg": 147632,
+            "n": 3104
           },
           "downtown dubai|1|apt": {
             "avg": 114182,
@@ -39799,8 +39799,8 @@
             "n": 122
           },
           "dubai marina|1|apt": {
-            "avg": 94123,
-            "n": 4046
+            "avg": 94058,
+            "n": 4034
           },
           "arjan|1|apt": {
             "avg": 65937,
@@ -40355,8 +40355,8 @@
             "n": 141
           },
           "dubai marina|3|apt": {
-            "avg": 230773,
-            "n": 915
+            "avg": 230868,
+            "n": 913
           },
           "remraam|1|apt": {
             "avg": 55638,
@@ -40699,8 +40699,8 @@
             "n": 38
           },
           "dubai harbour|2|apt": {
-            "avg": 212735,
-            "n": 502
+            "avg": 212146,
+            "n": 500
           },
           "dubai sports city|4+|townhouse": {
             "avg": 348946,
@@ -40939,8 +40939,8 @@
             "n": 49
           },
           "dubai harbour|1|apt": {
-            "avg": 130924,
-            "n": 591
+            "avg": 130886,
+            "n": 589
           },
           "al badaa|4+|villa": {
             "avg": 281667,
@@ -41279,8 +41279,8 @@
             "n": 27
           },
           "bluewaters island|2|apt": {
-            "avg": 422003,
-            "n": 64
+            "avg": 422511,
+            "n": 63
           },
           "umm suqeim|4+|villa": {
             "avg": 2442206,
@@ -42275,7 +42275,7 @@
         "financing_conditions": "N/A",
         "mortgage_source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
       },
-      "owner_briefing": "Rolling 7 days through today (11 Dec 2026 – 17 Dec 2026, Dubai): 0 transactions in your CSV worth AED N/A. Prior 7 days (4 Dec 2026 – 10 Dec 2026): 0 deals. Off-plan share N/A (Oqood-tagged rows).",
+      "owner_briefing": "Rolling 7 days through today (12 Dec 2026 – 18 Dec 2026, Dubai): 0 transactions in your CSV worth AED N/A. Prior 7 days (5 Dec 2026 – 11 Dec 2026): 0 deals. Off-plan share N/A (Oqood-tagged rows).",
       "data_freshness": "Transactions through 11 Sept 2026 · snapshot build (7d)",
       "sources_used": [
         "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)",
@@ -42299,7 +42299,7 @@
         "cur_avg_by_beds": {},
         "prev_avg_by_beds": {},
         "mom_avg_by_beds_pct": {},
-        "cur_days_elapsed": 17
+        "cur_days_elapsed": 18
       },
       "sale_txn_by_building_bed": {
         "tempo|1|apt": {
@@ -42399,8 +42399,8 @@
           "n": 6
         },
         "island park tower 1|2|apt": {
-          "avg": 2574857,
-          "n": 7
+          "avg": 2554000,
+          "n": 6
         },
         "westwood by imtiaz|Studio|apt": {
           "avg": 772500,
@@ -46179,8 +46179,8 @@
           "n": 12
         },
         "marina vista tower 1|1|apt": {
-          "avg": 2233611,
-          "n": 9
+          "avg": 2225313,
+          "n": 8
         },
         "residences at business central|2|apt": {
           "avg": 2483333,
@@ -47142,10 +47142,6 @@
           "avg": 951015,
           "n": 4
         },
-        "bluewaters 7|1|apt": {
-          "avg": 4933333,
-          "n": 3
-        },
         "creek vistas tower a|2|apt": {
           "avg": 1423995,
           "n": 18
@@ -47995,8 +47991,8 @@
           "n": 42
         },
         "palace beach residence tower 1|2|apt": {
-          "avg": 4475000,
-          "n": 4
+          "avg": 4266667,
+          "n": 3
         },
         "mas barsha residency|3|apt": {
           "avg": 4547490,
@@ -48191,8 +48187,8 @@
           "n": 8
         },
         "creek palace|2|apt": {
-          "avg": 3002909,
-          "n": 11
+          "avg": 2995500,
+          "n": 10
         },
         "rabdan building|1|apt": {
           "avg": 907823,
@@ -48275,8 +48271,8 @@
           "n": 5
         },
         "creek edge tower 1|2|apt": {
-          "avg": 2695000,
-          "n": 10
+          "avg": 2672222,
+          "n": 9
         },
         "project maybach|2|apt": {
           "avg": 3271989,
@@ -48839,8 +48835,8 @@
           "n": 4
         },
         "creek palace|1|apt": {
-          "avg": 1858214,
-          "n": 14
+          "avg": 1878077,
+          "n": 13
         },
         "azizi venice building 12a|1|apt": {
           "avg": 1156522,
@@ -48863,8 +48859,8 @@
           "n": 39
         },
         "creek gate tower 2|2|apt": {
-          "avg": 2550000,
-          "n": 5
+          "avg": 2562500,
+          "n": 4
         },
         "community sports arena|2|apt": {
           "avg": 2066271,
@@ -49011,8 +49007,8 @@
           "n": 14
         },
         "harbour gate tower 1|2|apt": {
-          "avg": 2658889,
-          "n": 9
+          "avg": 2681250,
+          "n": 8
         },
         "farm gardens 2|4+|villa": {
           "avg": 8640339,
@@ -49479,8 +49475,8 @@
           "n": 3
         },
         "grand|1|apt": {
-          "avg": 2180833,
-          "n": 18
+          "avg": 2173438,
+          "n": 16
         },
         "creek haven tower a|1|apt": {
           "avg": 1920644,
@@ -51275,8 +51271,8 @@
           "n": 5
         },
         "creek gate tower 1|3|apt": {
-          "avg": 3267483,
-          "n": 4
+          "avg": 3283333,
+          "n": 3
         },
         "churchill residency tower|2|apt": {
           "avg": 2130463,
@@ -51375,8 +51371,8 @@
           "n": 4
         },
         "surf building 2|1|apt": {
-          "avg": 1656250,
-          "n": 4
+          "avg": 1658333,
+          "n": 3
         },
         "cluster j|3|villa": {
           "avg": 5030000,
@@ -51423,8 +51419,8 @@
           "n": 8
         },
         "bonaire tower|1|apt": {
-          "avg": 1833259,
-          "n": 7
+          "avg": 1855469,
+          "n": 6
         },
         "eden house the park- building d|3|apt": {
           "avg": 11209928,
@@ -52903,8 +52899,8 @@
           "n": 7
         },
         "fairfield tower|1|apt": {
-          "avg": 1982671,
-          "n": 5
+          "avg": 1878339,
+          "n": 4
         },
         "sanctnary|3|townhouse": {
           "avg": 1792778,
@@ -52939,8 +52935,8 @@
           "n": 9
         },
         "harbour views 1|3|apt": {
-          "avg": 4167500,
-          "n": 4
+          "avg": 4040000,
+          "n": 3
         },
         "cove building 6|2|apt": {
           "avg": 2370578,
@@ -52979,8 +52975,8 @@
           "n": 3
         },
         "island park tower 2|2|apt": {
-          "avg": 2652857,
-          "n": 7
+          "avg": 2611667,
+          "n": 6
         },
         "equestra|3|townhouse": {
           "avg": 3737811,
@@ -55043,8 +55039,8 @@
           "n": 3
         },
         "bluewaters 2|3|apt": {
-          "avg": 11400000,
-          "n": 5
+          "avg": 11275000,
+          "n": 4
         },
         "elvira building 01|3|apt": {
           "avg": 3939629,
@@ -57023,8 +57019,8 @@
           "n": 7
         },
         "17 icon bay building 2|1|apt": {
-          "avg": 2000000,
-          "n": 4
+          "avg": 2033333,
+          "n": 3
         },
         "abbey crescent 2|2|apt": {
           "avg": 1399267,
@@ -62041,8 +62037,8 @@
           "n": 247
         },
         "dubai creek harbour|1|apt": {
-          "avg": 1931396,
-          "n": 1030
+          "avg": 1931422,
+          "n": 1025
         },
         "jumeirah village circle|1|apt": {
           "avg": 1093429,
@@ -62057,8 +62053,8 @@
           "n": 423
         },
         "dubai creek harbour|2|apt": {
-          "avg": 3262492,
-          "n": 1074
+          "avg": 3265318,
+          "n": 1068
         },
         "al furjan|Studio|apt": {
           "avg": 562881,
@@ -62081,8 +62077,8 @@
           "n": 41
         },
         "dubai creek harbour|3|apt": {
-          "avg": 4796298,
-          "n": 369
+          "avg": 4804273,
+          "n": 366
         },
         "dubai residence complex|1|apt": {
           "avg": 1021272,
@@ -62265,8 +62261,8 @@
           "n": 30
         },
         "dubai harbour|2|apt": {
-          "avg": 7257736,
-          "n": 195
+          "avg": 7268859,
+          "n": 194
         },
         "living legends|1|apt": {
           "avg": 969889,
@@ -62281,8 +62277,8 @@
           "n": 55
         },
         "dubai marina|1|apt": {
-          "avg": 1766316,
-          "n": 454
+          "avg": 1765061,
+          "n": 452
         },
         "sustainable city|4+|villa": {
           "avg": 4632425,
@@ -62545,8 +62541,8 @@
           "n": 248
         },
         "bluewaters island|3|apt": {
-          "avg": 11725793,
-          "n": 28
+          "avg": 11719341,
+          "n": 27
         },
         "town square|2|apt": {
           "avg": 1514981,
@@ -62741,8 +62737,8 @@
           "n": 53
         },
         "dubai harbour|1|apt": {
-          "avg": 3110351,
-          "n": 161
+          "avg": 3115416,
+          "n": 160
         },
         "al barsha south fourth|Studio|apt": {
           "avg": 750571,
@@ -63389,8 +63385,8 @@
           "n": 26
         },
         "bluewaters island|1|apt": {
-          "avg": 4280941,
-          "n": 23
+          "avg": 4270984,
+          "n": 22
         },
         "difc|2|apt": {
           "avg": 6374570,
@@ -64564,7 +64560,7 @@
       "sale_hot_listings_lookback_days": "365",
       "sale_hot_listings_min_txn": "3",
       "property_type_activity": {
-        "period": "Last 7 days (Dubai) — 11 Dec 2026 – 17 Dec 2026",
+        "period": "Last 7 days (Dubai) — 12 Dec 2026 – 18 Dec 2026",
         "entries": {
           "apt": {
             "label": "Apartment",
@@ -92565,11 +92561,6 @@
       "rental_charts_30d": {
         "rent_volume": [
           {
-            "date": "2026-12-10",
-            "label": "10 Dec",
-            "value": 0
-          },
-          {
             "date": "2026-12-11",
             "label": "11 Dec",
             "value": 0
@@ -92597,16 +92588,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "rent_volume_ma7": [
           {
-            "date": "2026-12-10",
-            "label": "10 Dec",
-            "value": 0
-          },
-          {
             "date": "2026-12-11",
             "label": "11 Dec",
             "value": 0
@@ -92634,16 +92625,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "rent_avg_aed": [
           {
-            "date": "2026-12-10",
-            "label": "10 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-11",
             "label": "11 Dec",
             "value": null
@@ -92671,16 +92662,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "rent_avg_aed_ma7": [
           {
-            "date": "2026-12-10",
-            "label": "10 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-11",
             "label": "11 Dec",
             "value": null
@@ -92708,16 +92699,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "psf": [
           {
-            "date": "2026-12-10",
-            "label": "10 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-11",
             "label": "11 Dec",
             "value": null
@@ -92745,16 +92736,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "psf_ma7": [
           {
-            "date": "2026-12-10",
-            "label": "10 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-11",
             "label": "11 Dec",
             "value": null
@@ -92783,24 +92774,29 @@
             "date": "2026-12-16",
             "label": "16 Dec",
             "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
+            "value": null
           }
         ],
         "rent_volume_weekly": [
           {
-            "label": "10 Dec–16 Dec",
+            "label": "11 Dec–17 Dec",
             "value": 0
           }
         ],
         "psf_weekly": [
           {
-            "label": "10 Dec–16 Dec",
+            "label": "11 Dec–17 Dec",
             "median": null
           }
         ],
         "wow_volume_pct": null,
         "wow_rent_pct": null,
         "wow_psf_pct": null,
-        "window_label": "2026-12-10 → 2026-12-16 (Dubai, 7 days)",
+        "window_label": "2026-12-11 → 2026-12-17 (Dubai, 7 days)",
         "window_days": 7
       },
       "rental_monthly": {
@@ -92812,7 +92808,7 @@
         "cur_psf_avg": null,
         "prev_psf_avg": null,
         "mom_psf_pct": null,
-        "cur_days_elapsed": 17
+        "cur_days_elapsed": 18
       },
       "rental_top_areas": [],
       "rental_top_areas_mode": "area",
@@ -93043,7 +93039,7 @@
           "recurrence": "New"
         }
       ],
-      "rental_owner_briefing": "Rolling 7 days (Last 7 days (Dubai) — 11 Dec 2026 – 17 Dec 2026, Dubai): 0 rental registrations in your CSV, annualised value AED N/A. Prior 7 days: 0 registrations.",
+      "rental_owner_briefing": "Rolling 7 days (Last 7 days (Dubai) — 12 Dec 2026 – 18 Dec 2026, Dubai): 0 rental registrations in your CSV, annualised value AED N/A. Prior 7 days: 0 registrations.",
       "listings": {
         "total": 53056,
         "data_type": "rental",
@@ -93051,11 +93047,6 @@
         "new_prev_7_days": 0,
         "wow_new_pct": null,
         "listings_added_by_day": [
-          {
-            "date": "2026-12-11",
-            "label": "11 Dec",
-            "count": 0
-          },
           {
             "date": "2026-12-12",
             "label": "12 Dec",
@@ -93085,14 +93076,14 @@
             "date": "2026-12-17",
             "label": "17 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-18",
+            "label": "18 Dec",
+            "count": 0
           }
         ],
         "listings_added_prev_by_day": [
-          {
-            "date": "2026-12-04",
-            "label": "4 Dec",
-            "count": 0
-          },
           {
             "date": "2026-12-05",
             "label": "5 Dec",
@@ -93122,20 +93113,25 @@
             "date": "2026-12-10",
             "label": "10 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-11",
+            "label": "11 Dec",
+            "count": 0
           }
         ],
-        "listings_added_period": "11 Dec – 17 Dec 2026 (Dubai)",
-        "listings_added_period_prior": "4 Dec – 10 Dec 2026 (Dubai)",
+        "listings_added_period": "12 Dec – 18 Dec 2026 (Dubai)",
+        "listings_added_period_prior": "5 Dec – 11 Dec 2026 (Dubai)",
         "listings_flow": {
           "avg_per_day_current": 0,
           "avg_per_day_prior": 0,
           "pct_of_inventory_week": 0,
           "peak_day_current": {
-            "label": "11 Dec",
+            "label": "12 Dec",
             "count": 0
           },
           "peak_day_prior": {
-            "label": "4 Dec",
+            "label": "5 Dec",
             "count": 0
           }
         },
@@ -110605,11 +110601,6 @@
         "wow_new_pct": null,
         "listings_added_by_day": [
           {
-            "date": "2026-12-11",
-            "label": "11 Dec",
-            "count": 0
-          },
-          {
             "date": "2026-12-12",
             "label": "12 Dec",
             "count": 0
@@ -110638,14 +110629,14 @@
             "date": "2026-12-17",
             "label": "17 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-18",
+            "label": "18 Dec",
+            "count": 0
           }
         ],
         "listings_added_prev_by_day": [
-          {
-            "date": "2026-12-04",
-            "label": "4 Dec",
-            "count": 0
-          },
           {
             "date": "2026-12-05",
             "label": "5 Dec",
@@ -110675,20 +110666,25 @@
             "date": "2026-12-10",
             "label": "10 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-11",
+            "label": "11 Dec",
+            "count": 0
           }
         ],
-        "listings_added_period": "11 Dec – 17 Dec 2026 (Dubai)",
-        "listings_added_period_prior": "4 Dec – 10 Dec 2026 (Dubai)",
+        "listings_added_period": "12 Dec – 18 Dec 2026 (Dubai)",
+        "listings_added_period_prior": "5 Dec – 11 Dec 2026 (Dubai)",
         "listings_flow": {
           "avg_per_day_current": 0,
           "avg_per_day_prior": 0,
           "pct_of_inventory_week": 0,
           "peak_day_current": {
-            "label": "11 Dec",
+            "label": "12 Dec",
             "count": 0
           },
           "peak_day_prior": {
-            "label": "4 Dec",
+            "label": "5 Dec",
             "count": 0
           }
         },
@@ -130051,11 +130047,6 @@
       "charts_30d": {
         "sale_volume": [
           {
-            "date": "2026-12-03",
-            "label": "3 Dec",
-            "value": 0
-          },
-          {
             "date": "2026-12-04",
             "label": "4 Dec",
             "value": 0
@@ -130118,16 +130109,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "psf": [
           {
-            "date": "2026-12-03",
-            "label": "3 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-04",
             "label": "4 Dec",
             "value": null
@@ -130190,16 +130181,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "sale_volume_ma7": [
           {
-            "date": "2026-12-03",
-            "label": "3 Dec",
-            "value": 0
-          },
-          {
             "date": "2026-12-04",
             "label": "4 Dec",
             "value": 0
@@ -130262,16 +130253,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "psf_ma7": [
           {
-            "date": "2026-12-03",
-            "label": "3 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-04",
             "label": "4 Dec",
             "value": null
@@ -130334,6 +130325,11 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
@@ -130341,7 +130337,7 @@
         "psf_weekly": [],
         "wow_volume_pct": null,
         "wow_psf_pct": null,
-        "window_label": "2026-12-03 → 2026-12-16 (Dubai, 14 days)",
+        "window_label": "2026-12-04 → 2026-12-17 (Dubai, 14 days)",
         "window_days": 14
       },
       "recent_sales_transactions": [
@@ -130628,7 +130624,7 @@
           "chg_period_label": "vs prior 14 days",
           "chg_yoy": "N/A",
           "trend": "flat",
-          "period": "Last 14 days (Dubai) — 4 Dec 2026 – 17 Dec 2026",
+          "period": "Last 14 days (Dubai) — 5 Dec 2026 – 18 Dec 2026",
           "source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
         },
         "sale_value_aed": {
@@ -130637,7 +130633,7 @@
           "chg_period_label": "vs prior 14 days",
           "chg_yoy": "N/A",
           "trend": "flat",
-          "period": "Last 14 days (Dubai) — 4 Dec 2026 – 17 Dec 2026",
+          "period": "Last 14 days (Dubai) — 5 Dec 2026 – 18 Dec 2026",
           "source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
         },
         "rent_volume": {
@@ -130646,7 +130642,7 @@
           "chg_period_label": "vs prior 14 days",
           "chg_yoy": "N/A",
           "trend": "flat",
-          "period": "Last 14 days (Dubai) — 4 Dec 2026 – 17 Dec 2026",
+          "period": "Last 14 days (Dubai) — 5 Dec 2026 – 18 Dec 2026",
           "source": "Rental CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/rentals.csv)"
         },
         "rent_value_aed": {
@@ -130655,11 +130651,11 @@
           "chg_period_label": "vs prior 14 days",
           "chg_yoy": "N/A",
           "trend": "flat",
-          "period": "Last 14 days (Dubai) — 4 Dec 2026 – 17 Dec 2026",
+          "period": "Last 14 days (Dubai) — 5 Dec 2026 – 18 Dec 2026",
           "source": "Rental CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/rentals.csv)",
           "note": "Sum of annualised rent (AED) for the week — contract rent not used."
         },
-        "period_label": "Last 14 days (Dubai) — 4 Dec 2026 – 17 Dec 2026"
+        "period_label": "Last 14 days (Dubai) — 5 Dec 2026 – 18 Dec 2026"
       },
       "prices": {
         "apt_psf_aed": "N/A",
@@ -130676,7 +130672,7 @@
         "townhouse_avg_aed_yield_ref_num": 3559776.4804735817,
         "yield_ref_lookback_days": "90",
         "price_index_chg_yoy": "N/A",
-        "price_period": "Last 14 days (Dubai) — 4 Dec 2026 – 17 Dec 2026",
+        "price_period": "Last 14 days (Dubai) — 5 Dec 2026 – 18 Dec 2026",
         "price_source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
       },
       "market_split": {
@@ -130684,7 +130680,7 @@
         "secondary_pct": "N/A",
         "offplan_chg_yoy": "N/A",
         "dominant_segment": "N/A",
-        "split_period": "Last 14 days (Dubai) — 4 Dec 2026 – 17 Dec 2026",
+        "split_period": "Last 14 days (Dubai) — 5 Dec 2026 – 18 Dec 2026",
         "note": "Off-plan is detected from Select Data Points = Oqood in your sales CSV."
       },
       "top_areas": [],
@@ -130719,7 +130715,7 @@
         "landlord_vs_tenant": "balanced",
         "note": "Rental metrics use Annualised Rental Price (AED) only. Weekly count/value + new vs renewal (Rent Recurrence) + bed averages.",
         "rental_source": "Rental CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/rentals.csv)",
-        "rental_period": "Last 14 days (Dubai) — 4 Dec 2026 – 17 Dec 2026",
+        "rental_period": "Last 14 days (Dubai) — 5 Dec 2026 – 18 Dec 2026",
         "txn_by_building_bed": {
           "hub canal 1|1|apt": {
             "avg": 60031,
@@ -131754,8 +131750,8 @@
             "n": 32
           },
           "residences at marina gate|2|apt": {
-            "avg": 206468,
-            "n": 174
+            "avg": 206736,
+            "n": 173
           },
           "building 220|Studio|apt": {
             "avg": 44956,
@@ -131810,8 +131806,8 @@
             "n": 17
           },
           "torch|1|apt": {
-            "avg": 84894,
-            "n": 71
+            "avg": 84892,
+            "n": 70
           },
           "al khair 3 building|2|apt": {
             "avg": 105000,
@@ -132858,8 +132854,8 @@
             "n": 181
           },
           "residences at marina gate|1|apt": {
-            "avg": 134355,
-            "n": 227
+            "avg": 134061,
+            "n": 225
           },
           "bella rose|Studio|apt": {
             "avg": 46259,
@@ -133278,8 +133274,8 @@
             "n": 76
           },
           "52 42 towers|2|apt": {
-            "avg": 179232,
-            "n": 106
+            "avg": 179129,
+            "n": 105
           },
           "jumeirah garden building 4|1|apt": {
             "avg": 80000,
@@ -134202,8 +134198,8 @@
             "n": 3
           },
           "marina diamonds|1|apt": {
-            "avg": 70302,
-            "n": 224
+            "avg": 70223,
+            "n": 223
           },
           "building x-08|Studio|apt": {
             "avg": 30857,
@@ -134230,8 +134226,8 @@
             "n": 43
           },
           "torch|2|apt": {
-            "avg": 119675,
-            "n": 120
+            "avg": 119773,
+            "n": 119
           },
           "pulse residence park | the pulse residence park b4|1|apt": {
             "avg": 51522,
@@ -136014,8 +136010,8 @@
             "n": 12
           },
           "al sahab|1|apt": {
-            "avg": 99558,
-            "n": 42
+            "avg": 99336,
+            "n": 40
           },
           "al ghurair centre|3|apt": {
             "avg": 126270,
@@ -138154,8 +138150,8 @@
             "n": 35
           },
           "marina diamonds|Studio|apt": {
-            "avg": 54791,
-            "n": 129
+            "avg": 54782,
+            "n": 128
           },
           "jewelz by danube|1|apt": {
             "avg": 67863,
@@ -138194,8 +138190,8 @@
             "n": 8
           },
           "marina promenade|1|apt": {
-            "avg": 111233,
-            "n": 149
+            "avg": 111173,
+            "n": 148
           },
           "bloom heights tower b|Studio|apt": {
             "avg": 52566,
@@ -140102,8 +140098,8 @@
             "n": 8
           },
           "sulafa tower|1|apt": {
-            "avg": 74613,
-            "n": 179
+            "avg": 74414,
+            "n": 178
           },
           "al jabri building|2|apt": {
             "avg": 61260,
@@ -140430,8 +140426,8 @@
             "n": 7
           },
           "dec towers|1|apt": {
-            "avg": 75518,
-            "n": 52
+            "avg": 75626,
+            "n": 51
           },
           "building 42|Studio|apt": {
             "avg": 32461,
@@ -141218,8 +141214,8 @@
             "n": 4
           },
           "marina vista tower 1|1|apt": {
-            "avg": 131451,
-            "n": 62
+            "avg": 131147,
+            "n": 61
           },
           "building r-14|1|apt": {
             "avg": 38163,
@@ -141238,8 +141234,8 @@
             "n": 15
           },
           "princess tower|2|apt": {
-            "avg": 119779,
-            "n": 95
+            "avg": 119670,
+            "n": 94
           },
           "shorooq building 20|1|apt": {
             "avg": 53444,
@@ -143758,8 +143754,8 @@
             "n": 10
           },
           "cayan tower|1|apt": {
-            "avg": 119717,
-            "n": 48
+            "avg": 119818,
+            "n": 47
           },
           "green diamond one|2|apt": {
             "avg": 76649,
@@ -148014,8 +148010,8 @@
             "n": 5
           },
           "23 marina|3|apt": {
-            "avg": 215577,
-            "n": 45
+            "avg": 215590,
+            "n": 44
           },
           "zaya hameni|2|apt": {
             "avg": 118050,
@@ -148702,8 +148698,8 @@
             "n": 14
           },
           "52 42 towers|1|apt": {
-            "avg": 118455,
-            "n": 45
+            "avg": 117397,
+            "n": 44
           },
           "building s-01|1|apt": {
             "avg": 44750,
@@ -148722,8 +148718,8 @@
             "n": 4
           },
           "beach vista tower 2|2|apt": {
-            "avg": 204656,
-            "n": 32
+            "avg": 204161,
+            "n": 31
           },
           "building 241|Studio|apt": {
             "avg": 44162,
@@ -149666,8 +149662,8 @@
             "n": 23
           },
           "marina terrace|2|apt": {
-            "avg": 151871,
-            "n": 15
+            "avg": 153791,
+            "n": 14
           },
           "building p-25|Studio|apt": {
             "avg": 29235,
@@ -149778,8 +149774,8 @@
             "n": 7
           },
           "liv marina tower|2|apt": {
-            "avg": 237879,
-            "n": 17
+            "avg": 233684,
+            "n": 16
           },
           "29 boulevard tower 1|2|apt": {
             "avg": 143979,
@@ -152378,8 +152374,8 @@
             "n": 11
           },
           "palace beach residence tower 2|2|apt": {
-            "avg": 200162,
-            "n": 36
+            "avg": 191596,
+            "n": 35
           },
           "berkeley place|Studio|apt": {
             "avg": 73500,
@@ -154210,8 +154206,8 @@
             "n": 6
           },
           "marina wharf|3|apt": {
-            "avg": 155151,
-            "n": 33
+            "avg": 154999,
+            "n": 32
           },
           "cbd-b03|2|apt": {
             "avg": 55813,
@@ -155194,8 +155190,8 @@
             "n": 5
           },
           "marina crown|1|apt": {
-            "avg": 79072,
-            "n": 55
+            "avg": 78832,
+            "n": 54
           },
           "al wasl hub block 2|2|apt": {
             "avg": 83823,
@@ -157854,8 +157850,8 @@
             "n": 7
           },
           "banyan tree residences|2|apt": {
-            "avg": 405622,
-            "n": 15
+            "avg": 406738,
+            "n": 14
           },
           "nad al sheba 1|2|apt": {
             "avg": 117000,
@@ -167134,8 +167130,8 @@
             "n": 4
           },
           "beach isle tower 2|1|apt": {
-            "avg": 119674,
-            "n": 18
+            "avg": 118807,
+            "n": 17
           },
           "sunrise bay tower 2|3|apt": {
             "avg": 356718,
@@ -169720,8 +169716,8 @@
             "n": 287
           },
           "dubai marina|Studio|apt": {
-            "avg": 64198,
-            "n": 663
+            "avg": 64211,
+            "n": 662
           },
           "business bay|2|apt": {
             "avg": 133503,
@@ -169880,8 +169876,8 @@
             "n": 412
           },
           "dubai marina|2|apt": {
-            "avg": 147675,
-            "n": 3110
+            "avg": 147632,
+            "n": 3104
           },
           "downtown dubai|1|apt": {
             "avg": 114182,
@@ -169984,8 +169980,8 @@
             "n": 122
           },
           "dubai marina|1|apt": {
-            "avg": 94123,
-            "n": 4046
+            "avg": 94058,
+            "n": 4034
           },
           "arjan|1|apt": {
             "avg": 65937,
@@ -170540,8 +170536,8 @@
             "n": 141
           },
           "dubai marina|3|apt": {
-            "avg": 230773,
-            "n": 915
+            "avg": 230868,
+            "n": 913
           },
           "remraam|1|apt": {
             "avg": 55638,
@@ -170884,8 +170880,8 @@
             "n": 38
           },
           "dubai harbour|2|apt": {
-            "avg": 212735,
-            "n": 502
+            "avg": 212146,
+            "n": 500
           },
           "dubai sports city|4+|townhouse": {
             "avg": 348946,
@@ -171124,8 +171120,8 @@
             "n": 49
           },
           "dubai harbour|1|apt": {
-            "avg": 130924,
-            "n": 591
+            "avg": 130886,
+            "n": 589
           },
           "al badaa|4+|villa": {
             "avg": 281667,
@@ -171464,8 +171460,8 @@
             "n": 27
           },
           "bluewaters island|2|apt": {
-            "avg": 422003,
-            "n": 64
+            "avg": 422511,
+            "n": 63
           },
           "umm suqeim|4+|villa": {
             "avg": 2442206,
@@ -172460,7 +172456,7 @@
         "financing_conditions": "N/A",
         "mortgage_source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
       },
-      "owner_briefing": "Rolling 14 days through today (4 Dec 2026 – 17 Dec 2026, Dubai): 0 transactions in your CSV worth AED N/A. Prior 14 days (20 Nov 2026 – 3 Dec 2026): 0 deals. Off-plan share N/A (Oqood-tagged rows).",
+      "owner_briefing": "Rolling 14 days through today (5 Dec 2026 – 18 Dec 2026, Dubai): 0 transactions in your CSV worth AED N/A. Prior 14 days (21 Nov 2026 – 4 Dec 2026): 0 deals. Off-plan share N/A (Oqood-tagged rows).",
       "data_freshness": "Transactions through 11 Sept 2026 · snapshot build (14d)",
       "sources_used": [
         "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)",
@@ -172484,7 +172480,7 @@
         "cur_avg_by_beds": {},
         "prev_avg_by_beds": {},
         "mom_avg_by_beds_pct": {},
-        "cur_days_elapsed": 17
+        "cur_days_elapsed": 18
       },
       "sale_txn_by_building_bed": {
         "tempo|1|apt": {
@@ -172584,8 +172580,8 @@
           "n": 6
         },
         "island park tower 1|2|apt": {
-          "avg": 2574857,
-          "n": 7
+          "avg": 2554000,
+          "n": 6
         },
         "westwood by imtiaz|Studio|apt": {
           "avg": 772500,
@@ -176364,8 +176360,8 @@
           "n": 12
         },
         "marina vista tower 1|1|apt": {
-          "avg": 2233611,
-          "n": 9
+          "avg": 2225313,
+          "n": 8
         },
         "residences at business central|2|apt": {
           "avg": 2483333,
@@ -177327,10 +177323,6 @@
           "avg": 951015,
           "n": 4
         },
-        "bluewaters 7|1|apt": {
-          "avg": 4933333,
-          "n": 3
-        },
         "creek vistas tower a|2|apt": {
           "avg": 1423995,
           "n": 18
@@ -178180,8 +178172,8 @@
           "n": 42
         },
         "palace beach residence tower 1|2|apt": {
-          "avg": 4475000,
-          "n": 4
+          "avg": 4266667,
+          "n": 3
         },
         "mas barsha residency|3|apt": {
           "avg": 4547490,
@@ -178376,8 +178368,8 @@
           "n": 8
         },
         "creek palace|2|apt": {
-          "avg": 3002909,
-          "n": 11
+          "avg": 2995500,
+          "n": 10
         },
         "rabdan building|1|apt": {
           "avg": 907823,
@@ -178460,8 +178452,8 @@
           "n": 5
         },
         "creek edge tower 1|2|apt": {
-          "avg": 2695000,
-          "n": 10
+          "avg": 2672222,
+          "n": 9
         },
         "project maybach|2|apt": {
           "avg": 3271989,
@@ -179024,8 +179016,8 @@
           "n": 4
         },
         "creek palace|1|apt": {
-          "avg": 1858214,
-          "n": 14
+          "avg": 1878077,
+          "n": 13
         },
         "azizi venice building 12a|1|apt": {
           "avg": 1156522,
@@ -179048,8 +179040,8 @@
           "n": 39
         },
         "creek gate tower 2|2|apt": {
-          "avg": 2550000,
-          "n": 5
+          "avg": 2562500,
+          "n": 4
         },
         "community sports arena|2|apt": {
           "avg": 2066271,
@@ -179196,8 +179188,8 @@
           "n": 14
         },
         "harbour gate tower 1|2|apt": {
-          "avg": 2658889,
-          "n": 9
+          "avg": 2681250,
+          "n": 8
         },
         "farm gardens 2|4+|villa": {
           "avg": 8640339,
@@ -179664,8 +179656,8 @@
           "n": 3
         },
         "grand|1|apt": {
-          "avg": 2180833,
-          "n": 18
+          "avg": 2173438,
+          "n": 16
         },
         "creek haven tower a|1|apt": {
           "avg": 1920644,
@@ -181460,8 +181452,8 @@
           "n": 5
         },
         "creek gate tower 1|3|apt": {
-          "avg": 3267483,
-          "n": 4
+          "avg": 3283333,
+          "n": 3
         },
         "churchill residency tower|2|apt": {
           "avg": 2130463,
@@ -181560,8 +181552,8 @@
           "n": 4
         },
         "surf building 2|1|apt": {
-          "avg": 1656250,
-          "n": 4
+          "avg": 1658333,
+          "n": 3
         },
         "cluster j|3|villa": {
           "avg": 5030000,
@@ -181608,8 +181600,8 @@
           "n": 8
         },
         "bonaire tower|1|apt": {
-          "avg": 1833259,
-          "n": 7
+          "avg": 1855469,
+          "n": 6
         },
         "eden house the park- building d|3|apt": {
           "avg": 11209928,
@@ -183088,8 +183080,8 @@
           "n": 7
         },
         "fairfield tower|1|apt": {
-          "avg": 1982671,
-          "n": 5
+          "avg": 1878339,
+          "n": 4
         },
         "sanctnary|3|townhouse": {
           "avg": 1792778,
@@ -183124,8 +183116,8 @@
           "n": 9
         },
         "harbour views 1|3|apt": {
-          "avg": 4167500,
-          "n": 4
+          "avg": 4040000,
+          "n": 3
         },
         "cove building 6|2|apt": {
           "avg": 2370578,
@@ -183164,8 +183156,8 @@
           "n": 3
         },
         "island park tower 2|2|apt": {
-          "avg": 2652857,
-          "n": 7
+          "avg": 2611667,
+          "n": 6
         },
         "equestra|3|townhouse": {
           "avg": 3737811,
@@ -185228,8 +185220,8 @@
           "n": 3
         },
         "bluewaters 2|3|apt": {
-          "avg": 11400000,
-          "n": 5
+          "avg": 11275000,
+          "n": 4
         },
         "elvira building 01|3|apt": {
           "avg": 3939629,
@@ -187208,8 +187200,8 @@
           "n": 7
         },
         "17 icon bay building 2|1|apt": {
-          "avg": 2000000,
-          "n": 4
+          "avg": 2033333,
+          "n": 3
         },
         "abbey crescent 2|2|apt": {
           "avg": 1399267,
@@ -192226,8 +192218,8 @@
           "n": 247
         },
         "dubai creek harbour|1|apt": {
-          "avg": 1931396,
-          "n": 1030
+          "avg": 1931422,
+          "n": 1025
         },
         "jumeirah village circle|1|apt": {
           "avg": 1093429,
@@ -192242,8 +192234,8 @@
           "n": 423
         },
         "dubai creek harbour|2|apt": {
-          "avg": 3262492,
-          "n": 1074
+          "avg": 3265318,
+          "n": 1068
         },
         "al furjan|Studio|apt": {
           "avg": 562881,
@@ -192266,8 +192258,8 @@
           "n": 41
         },
         "dubai creek harbour|3|apt": {
-          "avg": 4796298,
-          "n": 369
+          "avg": 4804273,
+          "n": 366
         },
         "dubai residence complex|1|apt": {
           "avg": 1021272,
@@ -192450,8 +192442,8 @@
           "n": 30
         },
         "dubai harbour|2|apt": {
-          "avg": 7257736,
-          "n": 195
+          "avg": 7268859,
+          "n": 194
         },
         "living legends|1|apt": {
           "avg": 969889,
@@ -192466,8 +192458,8 @@
           "n": 55
         },
         "dubai marina|1|apt": {
-          "avg": 1766316,
-          "n": 454
+          "avg": 1765061,
+          "n": 452
         },
         "sustainable city|4+|villa": {
           "avg": 4632425,
@@ -192730,8 +192722,8 @@
           "n": 248
         },
         "bluewaters island|3|apt": {
-          "avg": 11725793,
-          "n": 28
+          "avg": 11719341,
+          "n": 27
         },
         "town square|2|apt": {
           "avg": 1514981,
@@ -192926,8 +192918,8 @@
           "n": 53
         },
         "dubai harbour|1|apt": {
-          "avg": 3110351,
-          "n": 161
+          "avg": 3115416,
+          "n": 160
         },
         "al barsha south fourth|Studio|apt": {
           "avg": 750571,
@@ -193574,8 +193566,8 @@
           "n": 26
         },
         "bluewaters island|1|apt": {
-          "avg": 4280941,
-          "n": 23
+          "avg": 4270984,
+          "n": 22
         },
         "difc|2|apt": {
           "avg": 6374570,
@@ -194749,7 +194741,7 @@
       "sale_hot_listings_lookback_days": "365",
       "sale_hot_listings_min_txn": "3",
       "property_type_activity": {
-        "period": "Last 14 days (Dubai) — 4 Dec 2026 – 17 Dec 2026",
+        "period": "Last 14 days (Dubai) — 5 Dec 2026 – 18 Dec 2026",
         "entries": {
           "apt": {
             "label": "Apartment",
@@ -222750,11 +222742,6 @@
       "rental_charts_30d": {
         "rent_volume": [
           {
-            "date": "2026-12-03",
-            "label": "3 Dec",
-            "value": 0
-          },
-          {
             "date": "2026-12-04",
             "label": "4 Dec",
             "value": 0
@@ -222817,16 +222804,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "rent_volume_ma7": [
           {
-            "date": "2026-12-03",
-            "label": "3 Dec",
-            "value": 0
-          },
-          {
             "date": "2026-12-04",
             "label": "4 Dec",
             "value": 0
@@ -222889,16 +222876,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "rent_avg_aed": [
           {
-            "date": "2026-12-03",
-            "label": "3 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-04",
             "label": "4 Dec",
             "value": null
@@ -222961,16 +222948,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "rent_avg_aed_ma7": [
           {
-            "date": "2026-12-03",
-            "label": "3 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-04",
             "label": "4 Dec",
             "value": null
@@ -223033,16 +223020,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "psf": [
           {
-            "date": "2026-12-03",
-            "label": "3 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-04",
             "label": "4 Dec",
             "value": null
@@ -223105,16 +223092,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "psf_ma7": [
           {
-            "date": "2026-12-03",
-            "label": "3 Dec",
-            "value": null
-          },
-          {
             "date": "2026-12-04",
             "label": "4 Dec",
             "value": null
@@ -223178,32 +223165,37 @@
             "date": "2026-12-16",
             "label": "16 Dec",
             "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
+            "value": null
           }
         ],
         "rent_volume_weekly": [
           {
-            "label": "3 Dec–9 Dec",
+            "label": "4 Dec–10 Dec",
             "value": 0
           },
           {
-            "label": "10 Dec–16 Dec",
+            "label": "11 Dec–17 Dec",
             "value": 0
           }
         ],
         "psf_weekly": [
           {
-            "label": "3 Dec–9 Dec",
+            "label": "4 Dec–10 Dec",
             "median": null
           },
           {
-            "label": "10 Dec–16 Dec",
+            "label": "11 Dec–17 Dec",
             "median": null
           }
         ],
         "wow_volume_pct": null,
         "wow_rent_pct": null,
         "wow_psf_pct": null,
-        "window_label": "2026-12-03 → 2026-12-16 (Dubai, 14 days)",
+        "window_label": "2026-12-04 → 2026-12-17 (Dubai, 14 days)",
         "window_days": 14
       },
       "rental_monthly": {
@@ -223215,7 +223207,7 @@
         "cur_psf_avg": null,
         "prev_psf_avg": null,
         "mom_psf_pct": null,
-        "cur_days_elapsed": 17
+        "cur_days_elapsed": 18
       },
       "rental_top_areas": [],
       "rental_top_areas_mode": "area",
@@ -223446,7 +223438,7 @@
           "recurrence": "New"
         }
       ],
-      "rental_owner_briefing": "Rolling 14 days (Last 14 days (Dubai) — 4 Dec 2026 – 17 Dec 2026, Dubai): 0 rental registrations in your CSV, annualised value AED N/A. Prior 14 days: 0 registrations.",
+      "rental_owner_briefing": "Rolling 14 days (Last 14 days (Dubai) — 5 Dec 2026 – 18 Dec 2026, Dubai): 0 rental registrations in your CSV, annualised value AED N/A. Prior 14 days: 0 registrations.",
       "listings": {
         "total": 53056,
         "data_type": "rental",
@@ -223454,11 +223446,6 @@
         "new_prev_7_days": 0,
         "wow_new_pct": null,
         "listings_added_by_day": [
-          {
-            "date": "2026-12-11",
-            "label": "11 Dec",
-            "count": 0
-          },
           {
             "date": "2026-12-12",
             "label": "12 Dec",
@@ -223488,14 +223475,14 @@
             "date": "2026-12-17",
             "label": "17 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-18",
+            "label": "18 Dec",
+            "count": 0
           }
         ],
         "listings_added_prev_by_day": [
-          {
-            "date": "2026-12-04",
-            "label": "4 Dec",
-            "count": 0
-          },
           {
             "date": "2026-12-05",
             "label": "5 Dec",
@@ -223525,20 +223512,25 @@
             "date": "2026-12-10",
             "label": "10 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-11",
+            "label": "11 Dec",
+            "count": 0
           }
         ],
-        "listings_added_period": "11 Dec – 17 Dec 2026 (Dubai)",
-        "listings_added_period_prior": "4 Dec – 10 Dec 2026 (Dubai)",
+        "listings_added_period": "12 Dec – 18 Dec 2026 (Dubai)",
+        "listings_added_period_prior": "5 Dec – 11 Dec 2026 (Dubai)",
         "listings_flow": {
           "avg_per_day_current": 0,
           "avg_per_day_prior": 0,
           "pct_of_inventory_week": 0,
           "peak_day_current": {
-            "label": "11 Dec",
+            "label": "12 Dec",
             "count": 0
           },
           "peak_day_prior": {
-            "label": "4 Dec",
+            "label": "5 Dec",
             "count": 0
           }
         },
@@ -241008,11 +241000,6 @@
         "wow_new_pct": null,
         "listings_added_by_day": [
           {
-            "date": "2026-12-11",
-            "label": "11 Dec",
-            "count": 0
-          },
-          {
             "date": "2026-12-12",
             "label": "12 Dec",
             "count": 0
@@ -241041,14 +241028,14 @@
             "date": "2026-12-17",
             "label": "17 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-18",
+            "label": "18 Dec",
+            "count": 0
           }
         ],
         "listings_added_prev_by_day": [
-          {
-            "date": "2026-12-04",
-            "label": "4 Dec",
-            "count": 0
-          },
           {
             "date": "2026-12-05",
             "label": "5 Dec",
@@ -241078,20 +241065,25 @@
             "date": "2026-12-10",
             "label": "10 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-11",
+            "label": "11 Dec",
+            "count": 0
           }
         ],
-        "listings_added_period": "11 Dec – 17 Dec 2026 (Dubai)",
-        "listings_added_period_prior": "4 Dec – 10 Dec 2026 (Dubai)",
+        "listings_added_period": "12 Dec – 18 Dec 2026 (Dubai)",
+        "listings_added_period_prior": "5 Dec – 11 Dec 2026 (Dubai)",
         "listings_flow": {
           "avg_per_day_current": 0,
           "avg_per_day_prior": 0,
           "pct_of_inventory_week": 0,
           "peak_day_current": {
-            "label": "11 Dec",
+            "label": "12 Dec",
             "count": 0
           },
           "peak_day_prior": {
-            "label": "4 Dec",
+            "label": "5 Dec",
             "count": 0
           }
         },
@@ -260454,11 +260446,6 @@
       "charts_30d": {
         "sale_volume": [
           {
-            "date": "2026-11-17",
-            "label": "17 Nov",
-            "value": 0
-          },
-          {
             "date": "2026-11-18",
             "label": "18 Nov",
             "value": 0
@@ -260601,16 +260588,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "psf": [
           {
-            "date": "2026-11-17",
-            "label": "17 Nov",
-            "value": null
-          },
-          {
             "date": "2026-11-18",
             "label": "18 Nov",
             "value": null
@@ -260753,16 +260740,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "sale_volume_ma7": [
           {
-            "date": "2026-11-17",
-            "label": "17 Nov",
-            "value": 0
-          },
-          {
             "date": "2026-11-18",
             "label": "18 Nov",
             "value": 0
@@ -260905,16 +260892,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "psf_ma7": [
           {
-            "date": "2026-11-17",
-            "label": "17 Nov",
-            "value": null
-          },
-          {
             "date": "2026-11-18",
             "label": "18 Nov",
             "value": null
@@ -261057,6 +261044,11 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
@@ -261064,7 +261056,7 @@
         "psf_weekly": [],
         "wow_volume_pct": null,
         "wow_psf_pct": null,
-        "window_label": "2026-11-17 → 2026-12-16 (Dubai, 30 days)",
+        "window_label": "2026-11-18 → 2026-12-17 (Dubai, 30 days)",
         "window_days": 30
       },
       "recent_sales_transactions": [
@@ -261351,7 +261343,7 @@
           "chg_period_label": "vs prior 30 days",
           "chg_yoy": "N/A",
           "trend": "flat",
-          "period": "Last 30 days (Dubai) — 18 Nov 2026 – 17 Dec 2026",
+          "period": "Last 30 days (Dubai) — 19 Nov 2026 – 18 Dec 2026",
           "source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
         },
         "sale_value_aed": {
@@ -261360,29 +261352,29 @@
           "chg_period_label": "vs prior 30 days",
           "chg_yoy": "N/A",
           "trend": "flat",
-          "period": "Last 30 days (Dubai) — 18 Nov 2026 – 17 Dec 2026",
+          "period": "Last 30 days (Dubai) — 19 Nov 2026 – 18 Dec 2026",
           "source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
         },
         "rent_volume": {
           "value": "0",
-          "chg_wow": "-100.0%",
+          "chg_wow": "N/A",
           "chg_period_label": "vs prior 30 days",
           "chg_yoy": "N/A",
-          "trend": "down",
-          "period": "Last 30 days (Dubai) — 18 Nov 2026 – 17 Dec 2026",
+          "trend": "flat",
+          "period": "Last 30 days (Dubai) — 19 Nov 2026 – 18 Dec 2026",
           "source": "Rental CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/rentals.csv)"
         },
         "rent_value_aed": {
           "value": "AED N/A",
-          "chg_wow": "-100.0%",
+          "chg_wow": "N/A",
           "chg_period_label": "vs prior 30 days",
           "chg_yoy": "N/A",
-          "trend": "down",
-          "period": "Last 30 days (Dubai) — 18 Nov 2026 – 17 Dec 2026",
+          "trend": "flat",
+          "period": "Last 30 days (Dubai) — 19 Nov 2026 – 18 Dec 2026",
           "source": "Rental CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/rentals.csv)",
           "note": "Sum of annualised rent (AED) for the week — contract rent not used."
         },
-        "period_label": "Last 30 days (Dubai) — 18 Nov 2026 – 17 Dec 2026"
+        "period_label": "Last 30 days (Dubai) — 19 Nov 2026 – 18 Dec 2026"
       },
       "prices": {
         "apt_psf_aed": "N/A",
@@ -261399,7 +261391,7 @@
         "townhouse_avg_aed_yield_ref_num": 3559776.4804735817,
         "yield_ref_lookback_days": "90",
         "price_index_chg_yoy": "N/A",
-        "price_period": "Last 30 days (Dubai) — 18 Nov 2026 – 17 Dec 2026",
+        "price_period": "Last 30 days (Dubai) — 19 Nov 2026 – 18 Dec 2026",
         "price_source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
       },
       "market_split": {
@@ -261407,7 +261399,7 @@
         "secondary_pct": "N/A",
         "offplan_chg_yoy": "N/A",
         "dominant_segment": "N/A",
-        "split_period": "Last 30 days (Dubai) — 18 Nov 2026 – 17 Dec 2026",
+        "split_period": "Last 30 days (Dubai) — 19 Nov 2026 – 18 Dec 2026",
         "note": "Off-plan is detected from Select Data Points = Oqood in your sales CSV."
       },
       "top_areas": [],
@@ -261442,7 +261434,7 @@
         "landlord_vs_tenant": "balanced",
         "note": "Rental metrics use Annualised Rental Price (AED) only. Weekly count/value + new vs renewal (Rent Recurrence) + bed averages.",
         "rental_source": "Rental CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/rentals.csv)",
-        "rental_period": "Last 30 days (Dubai) — 18 Nov 2026 – 17 Dec 2026",
+        "rental_period": "Last 30 days (Dubai) — 19 Nov 2026 – 18 Dec 2026",
         "txn_by_building_bed": {
           "hub canal 1|1|apt": {
             "avg": 60031,
@@ -262477,8 +262469,8 @@
             "n": 32
           },
           "residences at marina gate|2|apt": {
-            "avg": 206468,
-            "n": 174
+            "avg": 206736,
+            "n": 173
           },
           "building 220|Studio|apt": {
             "avg": 44956,
@@ -262533,8 +262525,8 @@
             "n": 17
           },
           "torch|1|apt": {
-            "avg": 84894,
-            "n": 71
+            "avg": 84892,
+            "n": 70
           },
           "al khair 3 building|2|apt": {
             "avg": 105000,
@@ -263581,8 +263573,8 @@
             "n": 181
           },
           "residences at marina gate|1|apt": {
-            "avg": 134355,
-            "n": 227
+            "avg": 134061,
+            "n": 225
           },
           "bella rose|Studio|apt": {
             "avg": 46259,
@@ -264001,8 +263993,8 @@
             "n": 76
           },
           "52 42 towers|2|apt": {
-            "avg": 179232,
-            "n": 106
+            "avg": 179129,
+            "n": 105
           },
           "jumeirah garden building 4|1|apt": {
             "avg": 80000,
@@ -264925,8 +264917,8 @@
             "n": 3
           },
           "marina diamonds|1|apt": {
-            "avg": 70302,
-            "n": 224
+            "avg": 70223,
+            "n": 223
           },
           "building x-08|Studio|apt": {
             "avg": 30857,
@@ -264953,8 +264945,8 @@
             "n": 43
           },
           "torch|2|apt": {
-            "avg": 119675,
-            "n": 120
+            "avg": 119773,
+            "n": 119
           },
           "pulse residence park | the pulse residence park b4|1|apt": {
             "avg": 51522,
@@ -266737,8 +266729,8 @@
             "n": 12
           },
           "al sahab|1|apt": {
-            "avg": 99558,
-            "n": 42
+            "avg": 99336,
+            "n": 40
           },
           "al ghurair centre|3|apt": {
             "avg": 126270,
@@ -268877,8 +268869,8 @@
             "n": 35
           },
           "marina diamonds|Studio|apt": {
-            "avg": 54791,
-            "n": 129
+            "avg": 54782,
+            "n": 128
           },
           "jewelz by danube|1|apt": {
             "avg": 67863,
@@ -268917,8 +268909,8 @@
             "n": 8
           },
           "marina promenade|1|apt": {
-            "avg": 111233,
-            "n": 149
+            "avg": 111173,
+            "n": 148
           },
           "bloom heights tower b|Studio|apt": {
             "avg": 52566,
@@ -270825,8 +270817,8 @@
             "n": 8
           },
           "sulafa tower|1|apt": {
-            "avg": 74613,
-            "n": 179
+            "avg": 74414,
+            "n": 178
           },
           "al jabri building|2|apt": {
             "avg": 61260,
@@ -271153,8 +271145,8 @@
             "n": 7
           },
           "dec towers|1|apt": {
-            "avg": 75518,
-            "n": 52
+            "avg": 75626,
+            "n": 51
           },
           "building 42|Studio|apt": {
             "avg": 32461,
@@ -271941,8 +271933,8 @@
             "n": 4
           },
           "marina vista tower 1|1|apt": {
-            "avg": 131451,
-            "n": 62
+            "avg": 131147,
+            "n": 61
           },
           "building r-14|1|apt": {
             "avg": 38163,
@@ -271961,8 +271953,8 @@
             "n": 15
           },
           "princess tower|2|apt": {
-            "avg": 119779,
-            "n": 95
+            "avg": 119670,
+            "n": 94
           },
           "shorooq building 20|1|apt": {
             "avg": 53444,
@@ -274481,8 +274473,8 @@
             "n": 10
           },
           "cayan tower|1|apt": {
-            "avg": 119717,
-            "n": 48
+            "avg": 119818,
+            "n": 47
           },
           "green diamond one|2|apt": {
             "avg": 76649,
@@ -278737,8 +278729,8 @@
             "n": 5
           },
           "23 marina|3|apt": {
-            "avg": 215577,
-            "n": 45
+            "avg": 215590,
+            "n": 44
           },
           "zaya hameni|2|apt": {
             "avg": 118050,
@@ -279425,8 +279417,8 @@
             "n": 14
           },
           "52 42 towers|1|apt": {
-            "avg": 118455,
-            "n": 45
+            "avg": 117397,
+            "n": 44
           },
           "building s-01|1|apt": {
             "avg": 44750,
@@ -279445,8 +279437,8 @@
             "n": 4
           },
           "beach vista tower 2|2|apt": {
-            "avg": 204656,
-            "n": 32
+            "avg": 204161,
+            "n": 31
           },
           "building 241|Studio|apt": {
             "avg": 44162,
@@ -280389,8 +280381,8 @@
             "n": 23
           },
           "marina terrace|2|apt": {
-            "avg": 151871,
-            "n": 15
+            "avg": 153791,
+            "n": 14
           },
           "building p-25|Studio|apt": {
             "avg": 29235,
@@ -280501,8 +280493,8 @@
             "n": 7
           },
           "liv marina tower|2|apt": {
-            "avg": 237879,
-            "n": 17
+            "avg": 233684,
+            "n": 16
           },
           "29 boulevard tower 1|2|apt": {
             "avg": 143979,
@@ -283101,8 +283093,8 @@
             "n": 11
           },
           "palace beach residence tower 2|2|apt": {
-            "avg": 200162,
-            "n": 36
+            "avg": 191596,
+            "n": 35
           },
           "berkeley place|Studio|apt": {
             "avg": 73500,
@@ -284933,8 +284925,8 @@
             "n": 6
           },
           "marina wharf|3|apt": {
-            "avg": 155151,
-            "n": 33
+            "avg": 154999,
+            "n": 32
           },
           "cbd-b03|2|apt": {
             "avg": 55813,
@@ -285917,8 +285909,8 @@
             "n": 5
           },
           "marina crown|1|apt": {
-            "avg": 79072,
-            "n": 55
+            "avg": 78832,
+            "n": 54
           },
           "al wasl hub block 2|2|apt": {
             "avg": 83823,
@@ -288577,8 +288569,8 @@
             "n": 7
           },
           "banyan tree residences|2|apt": {
-            "avg": 405622,
-            "n": 15
+            "avg": 406738,
+            "n": 14
           },
           "nad al sheba 1|2|apt": {
             "avg": 117000,
@@ -297857,8 +297849,8 @@
             "n": 4
           },
           "beach isle tower 2|1|apt": {
-            "avg": 119674,
-            "n": 18
+            "avg": 118807,
+            "n": 17
           },
           "sunrise bay tower 2|3|apt": {
             "avg": 356718,
@@ -300443,8 +300435,8 @@
             "n": 287
           },
           "dubai marina|Studio|apt": {
-            "avg": 64198,
-            "n": 663
+            "avg": 64211,
+            "n": 662
           },
           "business bay|2|apt": {
             "avg": 133503,
@@ -300603,8 +300595,8 @@
             "n": 412
           },
           "dubai marina|2|apt": {
-            "avg": 147675,
-            "n": 3110
+            "avg": 147632,
+            "n": 3104
           },
           "downtown dubai|1|apt": {
             "avg": 114182,
@@ -300707,8 +300699,8 @@
             "n": 122
           },
           "dubai marina|1|apt": {
-            "avg": 94123,
-            "n": 4046
+            "avg": 94058,
+            "n": 4034
           },
           "arjan|1|apt": {
             "avg": 65937,
@@ -301263,8 +301255,8 @@
             "n": 141
           },
           "dubai marina|3|apt": {
-            "avg": 230773,
-            "n": 915
+            "avg": 230868,
+            "n": 913
           },
           "remraam|1|apt": {
             "avg": 55638,
@@ -301607,8 +301599,8 @@
             "n": 38
           },
           "dubai harbour|2|apt": {
-            "avg": 212735,
-            "n": 502
+            "avg": 212146,
+            "n": 500
           },
           "dubai sports city|4+|townhouse": {
             "avg": 348946,
@@ -301847,8 +301839,8 @@
             "n": 49
           },
           "dubai harbour|1|apt": {
-            "avg": 130924,
-            "n": 591
+            "avg": 130886,
+            "n": 589
           },
           "al badaa|4+|villa": {
             "avg": 281667,
@@ -302187,8 +302179,8 @@
             "n": 27
           },
           "bluewaters island|2|apt": {
-            "avg": 422003,
-            "n": 64
+            "avg": 422511,
+            "n": 63
           },
           "umm suqeim|4+|villa": {
             "avg": 2442206,
@@ -303183,7 +303175,7 @@
         "financing_conditions": "N/A",
         "mortgage_source": "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)"
       },
-      "owner_briefing": "Rolling 30 days through today (18 Nov 2026 – 17 Dec 2026, Dubai): 0 transactions in your CSV worth AED N/A. Prior 30 days (19 Oct 2026 – 17 Nov 2026): 0 deals. Off-plan share N/A (Oqood-tagged rows).",
+      "owner_briefing": "Rolling 30 days through today (19 Nov 2026 – 18 Dec 2026, Dubai): 0 transactions in your CSV worth AED N/A. Prior 30 days (20 Oct 2026 – 18 Nov 2026): 0 deals. Off-plan share N/A (Oqood-tagged rows).",
       "data_freshness": "Transactions through 11 Sept 2026 · snapshot build (30d)",
       "sources_used": [
         "Self-hosted CSV (https://raw.githubusercontent.com/caruanakyle98/intel-data/main/sales.csv)",
@@ -303207,7 +303199,7 @@
         "cur_avg_by_beds": {},
         "prev_avg_by_beds": {},
         "mom_avg_by_beds_pct": {},
-        "cur_days_elapsed": 17
+        "cur_days_elapsed": 18
       },
       "sale_txn_by_building_bed": {
         "tempo|1|apt": {
@@ -303307,8 +303299,8 @@
           "n": 6
         },
         "island park tower 1|2|apt": {
-          "avg": 2574857,
-          "n": 7
+          "avg": 2554000,
+          "n": 6
         },
         "westwood by imtiaz|Studio|apt": {
           "avg": 772500,
@@ -307087,8 +307079,8 @@
           "n": 12
         },
         "marina vista tower 1|1|apt": {
-          "avg": 2233611,
-          "n": 9
+          "avg": 2225313,
+          "n": 8
         },
         "residences at business central|2|apt": {
           "avg": 2483333,
@@ -308050,10 +308042,6 @@
           "avg": 951015,
           "n": 4
         },
-        "bluewaters 7|1|apt": {
-          "avg": 4933333,
-          "n": 3
-        },
         "creek vistas tower a|2|apt": {
           "avg": 1423995,
           "n": 18
@@ -308903,8 +308891,8 @@
           "n": 42
         },
         "palace beach residence tower 1|2|apt": {
-          "avg": 4475000,
-          "n": 4
+          "avg": 4266667,
+          "n": 3
         },
         "mas barsha residency|3|apt": {
           "avg": 4547490,
@@ -309099,8 +309087,8 @@
           "n": 8
         },
         "creek palace|2|apt": {
-          "avg": 3002909,
-          "n": 11
+          "avg": 2995500,
+          "n": 10
         },
         "rabdan building|1|apt": {
           "avg": 907823,
@@ -309183,8 +309171,8 @@
           "n": 5
         },
         "creek edge tower 1|2|apt": {
-          "avg": 2695000,
-          "n": 10
+          "avg": 2672222,
+          "n": 9
         },
         "project maybach|2|apt": {
           "avg": 3271989,
@@ -309747,8 +309735,8 @@
           "n": 4
         },
         "creek palace|1|apt": {
-          "avg": 1858214,
-          "n": 14
+          "avg": 1878077,
+          "n": 13
         },
         "azizi venice building 12a|1|apt": {
           "avg": 1156522,
@@ -309771,8 +309759,8 @@
           "n": 39
         },
         "creek gate tower 2|2|apt": {
-          "avg": 2550000,
-          "n": 5
+          "avg": 2562500,
+          "n": 4
         },
         "community sports arena|2|apt": {
           "avg": 2066271,
@@ -309919,8 +309907,8 @@
           "n": 14
         },
         "harbour gate tower 1|2|apt": {
-          "avg": 2658889,
-          "n": 9
+          "avg": 2681250,
+          "n": 8
         },
         "farm gardens 2|4+|villa": {
           "avg": 8640339,
@@ -310387,8 +310375,8 @@
           "n": 3
         },
         "grand|1|apt": {
-          "avg": 2180833,
-          "n": 18
+          "avg": 2173438,
+          "n": 16
         },
         "creek haven tower a|1|apt": {
           "avg": 1920644,
@@ -312183,8 +312171,8 @@
           "n": 5
         },
         "creek gate tower 1|3|apt": {
-          "avg": 3267483,
-          "n": 4
+          "avg": 3283333,
+          "n": 3
         },
         "churchill residency tower|2|apt": {
           "avg": 2130463,
@@ -312283,8 +312271,8 @@
           "n": 4
         },
         "surf building 2|1|apt": {
-          "avg": 1656250,
-          "n": 4
+          "avg": 1658333,
+          "n": 3
         },
         "cluster j|3|villa": {
           "avg": 5030000,
@@ -312331,8 +312319,8 @@
           "n": 8
         },
         "bonaire tower|1|apt": {
-          "avg": 1833259,
-          "n": 7
+          "avg": 1855469,
+          "n": 6
         },
         "eden house the park- building d|3|apt": {
           "avg": 11209928,
@@ -313811,8 +313799,8 @@
           "n": 7
         },
         "fairfield tower|1|apt": {
-          "avg": 1982671,
-          "n": 5
+          "avg": 1878339,
+          "n": 4
         },
         "sanctnary|3|townhouse": {
           "avg": 1792778,
@@ -313847,8 +313835,8 @@
           "n": 9
         },
         "harbour views 1|3|apt": {
-          "avg": 4167500,
-          "n": 4
+          "avg": 4040000,
+          "n": 3
         },
         "cove building 6|2|apt": {
           "avg": 2370578,
@@ -313887,8 +313875,8 @@
           "n": 3
         },
         "island park tower 2|2|apt": {
-          "avg": 2652857,
-          "n": 7
+          "avg": 2611667,
+          "n": 6
         },
         "equestra|3|townhouse": {
           "avg": 3737811,
@@ -315951,8 +315939,8 @@
           "n": 3
         },
         "bluewaters 2|3|apt": {
-          "avg": 11400000,
-          "n": 5
+          "avg": 11275000,
+          "n": 4
         },
         "elvira building 01|3|apt": {
           "avg": 3939629,
@@ -317931,8 +317919,8 @@
           "n": 7
         },
         "17 icon bay building 2|1|apt": {
-          "avg": 2000000,
-          "n": 4
+          "avg": 2033333,
+          "n": 3
         },
         "abbey crescent 2|2|apt": {
           "avg": 1399267,
@@ -322949,8 +322937,8 @@
           "n": 247
         },
         "dubai creek harbour|1|apt": {
-          "avg": 1931396,
-          "n": 1030
+          "avg": 1931422,
+          "n": 1025
         },
         "jumeirah village circle|1|apt": {
           "avg": 1093429,
@@ -322965,8 +322953,8 @@
           "n": 423
         },
         "dubai creek harbour|2|apt": {
-          "avg": 3262492,
-          "n": 1074
+          "avg": 3265318,
+          "n": 1068
         },
         "al furjan|Studio|apt": {
           "avg": 562881,
@@ -322989,8 +322977,8 @@
           "n": 41
         },
         "dubai creek harbour|3|apt": {
-          "avg": 4796298,
-          "n": 369
+          "avg": 4804273,
+          "n": 366
         },
         "dubai residence complex|1|apt": {
           "avg": 1021272,
@@ -323173,8 +323161,8 @@
           "n": 30
         },
         "dubai harbour|2|apt": {
-          "avg": 7257736,
-          "n": 195
+          "avg": 7268859,
+          "n": 194
         },
         "living legends|1|apt": {
           "avg": 969889,
@@ -323189,8 +323177,8 @@
           "n": 55
         },
         "dubai marina|1|apt": {
-          "avg": 1766316,
-          "n": 454
+          "avg": 1765061,
+          "n": 452
         },
         "sustainable city|4+|villa": {
           "avg": 4632425,
@@ -323453,8 +323441,8 @@
           "n": 248
         },
         "bluewaters island|3|apt": {
-          "avg": 11725793,
-          "n": 28
+          "avg": 11719341,
+          "n": 27
         },
         "town square|2|apt": {
           "avg": 1514981,
@@ -323649,8 +323637,8 @@
           "n": 53
         },
         "dubai harbour|1|apt": {
-          "avg": 3110351,
-          "n": 161
+          "avg": 3115416,
+          "n": 160
         },
         "al barsha south fourth|Studio|apt": {
           "avg": 750571,
@@ -324297,8 +324285,8 @@
           "n": 26
         },
         "bluewaters island|1|apt": {
-          "avg": 4280941,
-          "n": 23
+          "avg": 4270984,
+          "n": 22
         },
         "difc|2|apt": {
           "avg": 6374570,
@@ -325472,7 +325460,7 @@
       "sale_hot_listings_lookback_days": "365",
       "sale_hot_listings_min_txn": "3",
       "property_type_activity": {
-        "period": "Last 30 days (Dubai) — 18 Nov 2026 – 17 Dec 2026",
+        "period": "Last 30 days (Dubai) — 19 Nov 2026 – 18 Dec 2026",
         "entries": {
           "apt": {
             "label": "Apartment",
@@ -325482,8 +325470,8 @@
             "sale_trend": null,
             "rent_vol": 0,
             "rent_pct": 0,
-            "rent_wow": "-100.0%",
-            "rent_trend": "down"
+            "rent_wow": null,
+            "rent_trend": null
           },
           "villa": {
             "label": "Villa",
@@ -353473,11 +353461,6 @@
       "rental_charts_30d": {
         "rent_volume": [
           {
-            "date": "2026-11-17",
-            "label": "17 Nov",
-            "value": 0
-          },
-          {
             "date": "2026-11-18",
             "label": "18 Nov",
             "value": 0
@@ -353620,16 +353603,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "rent_volume_ma7": [
           {
-            "date": "2026-11-17",
-            "label": "17 Nov",
-            "value": 0
-          },
-          {
             "date": "2026-11-18",
             "label": "18 Nov",
             "value": 0
@@ -353772,16 +353755,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": 0
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": 0
           }
         ],
         "rent_avg_aed": [
           {
-            "date": "2026-11-17",
-            "label": "17 Nov",
-            "value": null
-          },
-          {
             "date": "2026-11-18",
             "label": "18 Nov",
             "value": null
@@ -353924,16 +353907,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "rent_avg_aed_ma7": [
           {
-            "date": "2026-11-17",
-            "label": "17 Nov",
-            "value": null
-          },
-          {
             "date": "2026-11-18",
             "label": "18 Nov",
             "value": null
@@ -354076,16 +354059,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "psf": [
           {
-            "date": "2026-11-17",
-            "label": "17 Nov",
-            "value": null
-          },
-          {
             "date": "2026-11-18",
             "label": "18 Nov",
             "value": null
@@ -354228,16 +354211,16 @@
           {
             "date": "2026-12-16",
             "label": "16 Dec",
+            "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
             "value": null
           }
         ],
         "psf_ma7": [
           {
-            "date": "2026-11-17",
-            "label": "17 Nov",
-            "value": null
-          },
-          {
             "date": "2026-11-18",
             "label": "18 Nov",
             "value": null
@@ -354381,56 +354364,61 @@
             "date": "2026-12-16",
             "label": "16 Dec",
             "value": null
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 Dec",
+            "value": null
           }
         ],
         "rent_volume_weekly": [
           {
-            "label": "17 Nov–23 Nov",
+            "label": "18 Nov–24 Nov",
             "value": 0
           },
           {
-            "label": "24 Nov–30 Nov",
+            "label": "25 Nov–1 Dec",
             "value": 0
           },
           {
-            "label": "1 Dec–7 Dec",
+            "label": "2 Dec–8 Dec",
             "value": 0
           },
           {
-            "label": "8 Dec–14 Dec",
+            "label": "9 Dec–15 Dec",
             "value": 0
           },
           {
-            "label": "10 Dec–16 Dec",
+            "label": "11 Dec–17 Dec",
             "value": 0
           }
         ],
         "psf_weekly": [
           {
-            "label": "17 Nov–23 Nov",
+            "label": "18 Nov–24 Nov",
             "median": null
           },
           {
-            "label": "24 Nov–30 Nov",
+            "label": "25 Nov–1 Dec",
             "median": null
           },
           {
-            "label": "1 Dec–7 Dec",
+            "label": "2 Dec–8 Dec",
             "median": null
           },
           {
-            "label": "8 Dec–14 Dec",
+            "label": "9 Dec–15 Dec",
             "median": null
           },
           {
-            "label": "10 Dec–16 Dec",
+            "label": "11 Dec–17 Dec",
             "median": null
           }
         ],
         "wow_volume_pct": null,
         "wow_rent_pct": null,
         "wow_psf_pct": null,
-        "window_label": "2026-11-17 → 2026-12-16 (Dubai, 30 days)",
+        "window_label": "2026-11-18 → 2026-12-17 (Dubai, 30 days)",
         "window_days": 30
       },
       "rental_monthly": {
@@ -354442,7 +354430,7 @@
         "cur_psf_avg": null,
         "prev_psf_avg": null,
         "mom_psf_pct": null,
-        "cur_days_elapsed": 17
+        "cur_days_elapsed": 18
       },
       "rental_top_areas": [],
       "rental_top_areas_mode": "area",
@@ -354673,7 +354661,7 @@
           "recurrence": "New"
         }
       ],
-      "rental_owner_briefing": "Rolling 30 days (Last 30 days (Dubai) — 18 Nov 2026 – 17 Dec 2026, Dubai): 0 rental registrations in your CSV, annualised value AED N/A. Prior 30 days: 1 registrations.",
+      "rental_owner_briefing": "Rolling 30 days (Last 30 days (Dubai) — 19 Nov 2026 – 18 Dec 2026, Dubai): 0 rental registrations in your CSV, annualised value AED N/A. Prior 30 days: 0 registrations.",
       "listings": {
         "total": 53056,
         "data_type": "rental",
@@ -354681,11 +354669,6 @@
         "new_prev_7_days": 0,
         "wow_new_pct": null,
         "listings_added_by_day": [
-          {
-            "date": "2026-12-11",
-            "label": "11 Dec",
-            "count": 0
-          },
           {
             "date": "2026-12-12",
             "label": "12 Dec",
@@ -354715,14 +354698,14 @@
             "date": "2026-12-17",
             "label": "17 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-18",
+            "label": "18 Dec",
+            "count": 0
           }
         ],
         "listings_added_prev_by_day": [
-          {
-            "date": "2026-12-04",
-            "label": "4 Dec",
-            "count": 0
-          },
           {
             "date": "2026-12-05",
             "label": "5 Dec",
@@ -354752,20 +354735,25 @@
             "date": "2026-12-10",
             "label": "10 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-11",
+            "label": "11 Dec",
+            "count": 0
           }
         ],
-        "listings_added_period": "11 Dec – 17 Dec 2026 (Dubai)",
-        "listings_added_period_prior": "4 Dec – 10 Dec 2026 (Dubai)",
+        "listings_added_period": "12 Dec – 18 Dec 2026 (Dubai)",
+        "listings_added_period_prior": "5 Dec – 11 Dec 2026 (Dubai)",
         "listings_flow": {
           "avg_per_day_current": 0,
           "avg_per_day_prior": 0,
           "pct_of_inventory_week": 0,
           "peak_day_current": {
-            "label": "11 Dec",
+            "label": "12 Dec",
             "count": 0
           },
           "peak_day_prior": {
-            "label": "4 Dec",
+            "label": "5 Dec",
             "count": 0
           }
         },
@@ -372235,11 +372223,6 @@
         "wow_new_pct": null,
         "listings_added_by_day": [
           {
-            "date": "2026-12-11",
-            "label": "11 Dec",
-            "count": 0
-          },
-          {
             "date": "2026-12-12",
             "label": "12 Dec",
             "count": 0
@@ -372268,14 +372251,14 @@
             "date": "2026-12-17",
             "label": "17 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-18",
+            "label": "18 Dec",
+            "count": 0
           }
         ],
         "listings_added_prev_by_day": [
-          {
-            "date": "2026-12-04",
-            "label": "4 Dec",
-            "count": 0
-          },
           {
             "date": "2026-12-05",
             "label": "5 Dec",
@@ -372305,20 +372288,25 @@
             "date": "2026-12-10",
             "label": "10 Dec",
             "count": 0
+          },
+          {
+            "date": "2026-12-11",
+            "label": "11 Dec",
+            "count": 0
           }
         ],
-        "listings_added_period": "11 Dec – 17 Dec 2026 (Dubai)",
-        "listings_added_period_prior": "4 Dec – 10 Dec 2026 (Dubai)",
+        "listings_added_period": "12 Dec – 18 Dec 2026 (Dubai)",
+        "listings_added_period_prior": "5 Dec – 11 Dec 2026 (Dubai)",
         "listings_flow": {
           "avg_per_day_current": 0,
           "avg_per_day_prior": 0,
           "pct_of_inventory_week": 0,
           "peak_day_current": {
-            "label": "11 Dec",
+            "label": "12 Dec",
             "count": 0
           },
           "peak_day_prior": {
-            "label": "4 Dec",
+            "label": "5 Dec",
             "count": 0
           }
         },
@@ -391677,5 +391665,5 @@
       }
     }
   },
-  "generated_at": "2026-12-17T11:26:12.715Z"
+  "generated_at": "2026-12-18T10:57:24.842Z"
 }
